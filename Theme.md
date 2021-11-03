@@ -16,11 +16,11 @@ Well they need to find some weapons and supplies to survive.
 **What is its architectural style?**
 It's a swamp, perhaps have some log cabins.
 
-Initial WAD:
+**Initial WAD:**
 
 ![](https://github.com/Vantrono/Singleplayer-Level/blob/main/Screenshots/Jungle.PNG)
 
-Important wads for theming:
+**Important wads for theming:**
 
 ![](https://github.com/Vantrono/Singleplayer-Level/blob/main/Screenshots/ForestWad.PNG)
 
