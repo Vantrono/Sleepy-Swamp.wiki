@@ -13,7 +13,7 @@ The swamp isn't the only thing they should be worried about.
 **What here is powerful or valuable?**
 Well they need to find some weapons and supplies to survive.
 
-**What is its architectural style? **
+**What is its architectural style?**
 It's a swamp, perhaps have some log cabins.
 
 Initial WAD:
