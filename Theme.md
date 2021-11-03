@@ -1,4 +1,5 @@
-The theme of my level is supposed to be in a Swamp/Jungle 
+The theme of my level is supposed to be in a Swamp/Jungle
+It's supposed to be spooky but also lots of action.
 Here are some quick explanations:
 
 **Where is this place in the world?**
