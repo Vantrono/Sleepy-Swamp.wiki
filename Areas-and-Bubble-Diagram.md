@@ -46,4 +46,4 @@ Gameplay:
 
 ## Bubble Diagram
 
-![](https://github.com/Vantrono/Singleplayer-Level/blob/main/Maps%20and%20Diagrams/Bubble%20DiagramMini.png)
+![](https://github.com/Vantrono/Singleplayer-Level/blob/main/Maps%20and%20Diagrams/Bubble%20DiagramSmall.png)
