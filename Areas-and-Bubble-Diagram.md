@@ -1,35 +1,35 @@
 ### Entrance
-Narrative:
+Narrative: Player starts out here. Surrounded by tall trees and mossy rocks. It's still light out here. 
 
-Gameplay:
+Gameplay: No enemies starting point. Player will have two choices Cabin and Pitfall zones but the player will need to get the key from the Cabin to proceed pass the pitfall zone. 
 
 ### Cabin
-Narrative:
+Narrative: A lonely cabin surrounded by rocks and the trees are cut down. The cabin has some light coming out of it so players would come in. Inside has some enemies that looks undead. Something happened to them. The key to proceed is in here.
 
-Gameplay:
+Gameplay: One encounter with two melee enemies. Nothing special but there is a key to retrieve. 
 
 ### Pitfall
-Narrative:
+Narrative: An enclosed area with many traps around. Dangerous forest. The enclosed area leads to a more open area with an old mossy door at the end of it. It requires a key to open. The thing that opens is the ground and the player will fall to the next area Deep Woods. 
 
-Gameplay:
+Gameplay: No enemies but there will be traps around that could damage the player.
 
 
 ### Deep Woods
-Narrative:
+Narrative: The player falls down into a pool of swampy water. Right in front of them after falling is a weapon. Someone died when they fell previously. There is another door at the end of the area in front of you that requires two keys. Players will then have the choice to go to the Swamp(left) or the Cave(right) to gather the keys. 
 
-Gameplay:
+Gameplay: There are two encounters here and they will spawn different enemy types depending on the swamp trigger or cave trigger. If they go to the swamp they will trigger swarmer enemies and when the trigger the cave one it will be ranged enemies. 
 
 
 ### Swamp
-Narrative:
+Narrative: Big swampy area that will require players to wade through the water to get to land points that have light posts. The lights will be key to guiding the player in the right direction. 
 
-Gameplay:
+Gameplay: Many encounters here with roughly three swarmers each. It will depend on the player if they go to areas they are not in the right direction but there will also be one forced encounter near the key itself.
 
 
 ### Cavern
-Narrative:
+Narrative: A medium sized cave that has bones everywhere. Players will have plenty of lights here because of all of the torches. The reason for the torches is because the enemies inside are ranged and need to see what to hit. 
 
-Gameplay:
+Gameplay:Multiple encounters with ranged units and some melee units. The melee units will be around corners while the ranged ones will be higher up. 
 
 
 ### Cabin 2
