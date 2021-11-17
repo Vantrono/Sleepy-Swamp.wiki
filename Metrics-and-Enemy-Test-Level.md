@@ -17,3 +17,6 @@ Both orange blocks are 57 blocks up and the on he left has a width of 33. You ca
 
 ## Enemy Metrics
 
+* Shambler Width - 64
+
+![](https://github.com/Vantrono/Sleepy-Swamp/blob/main/Screenshots/ShamblerWidth.png)
