@@ -4,7 +4,11 @@ I chose Quake enemies to fulfill these basic enemy archetypes.
 # **Swarmer**
 A small, close-range enemy with low hit points. Good in swarms.
 
+![](https://github.com/Vantrono/Sleepy-Swamp/blob/main/Screenshots/Dog.PNG)
+
 ![](https://github.com/Vantrono/Sleepy-Swamp/blob/main/Screenshots/Fish.PNG)
+
+
 
 # **Melee**
 An enemy that runs up close and attacks the player with a weapon.
