@@ -19,4 +19,12 @@ Both orange blocks are 57 blocks up and the on he left has a width of 33. You ca
 
 * Shambler Width - 64
 
+Making sure the player can get through and having the Shambler stuck on one side can cause some cheese tactics so I want to make sure they can get by without getting stuck.
+
 ![](https://github.com/Vantrono/Sleepy-Swamp/blob/main/Screenshots/ShamblerWidth.png)
+
+Something I noticed was that when the shalrath monster shoots it is an explosive bomb that follows you. Zombies on the other hand can only be killed by explosives so I then this happened:
+
+![](https://github.com/Vantrono/Sleepy-Swamp/blob/main/Gifs/Enemy%20Metric.gif)
+
+Players will be able to dodge the explosives and kill the zombies in one. It also flies around corners so you could have the explosives follow you for a while.
