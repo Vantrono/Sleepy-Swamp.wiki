@@ -26,3 +26,6 @@ It's a swamp, perhaps have some log cabins.
 ![](https://github.com/Vantrono/Singleplayer-Level/blob/main/Screenshots/ForestWad.PNG)
 
 ![](https://github.com/Vantrono/Singleplayer-Level/blob/main/Screenshots/SwampWad.PNG)
+
+
+Wads from [here](https://github.com/Vantrono/Singleplayer-Level/wiki/Credits) 
