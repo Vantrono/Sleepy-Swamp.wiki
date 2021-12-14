@@ -15,6 +15,6 @@ Inside of the Cabin has a little section in which you have to dodge incoming spi
 
 ![](https://github.com/Vantrono/Sleepy-Swamp/blob/main/Screenshots/Trap.png)
 
-### The big tree was difficult to texture because it had so many faces. I turned out better than expected but it's something I need to work on if time allowed. The lighting here was difficult to do because I didn't want to light up the tree but I also wanted the player to see everything. It was a good mix.
+The big tree was difficult to texture because it had so many faces. I turned out better than expected but it's something I need to work on if time allowed. The lighting here was difficult to do because I didn't want to light up the tree but I also wanted the player to see everything. It was a good mix.
 
 ![](https://github.com/Vantrono/Sleepy-Swamp/blob/main/Screenshots/Tree.png)
